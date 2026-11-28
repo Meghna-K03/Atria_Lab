@@ -1,6 +1,5 @@
 from heapq import heapify, heappop, heappush
 
-
 def _schedule_tasks(deps):
     """Return the scheduled tasks and the total number of tasks."""
     remaining = dict.fromkeys(deps, 0)
