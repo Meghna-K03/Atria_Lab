@@ -31,7 +31,7 @@ def classify(doc, labeled_corpus):
 
 
 
-SupportIQ lab solution — Hand-Built TF-IDF Ticket Classifier
+#SupportIQ lab solution — Hand-Built TF-IDF Ticket Classifier
 
 
 from collections import Counter
