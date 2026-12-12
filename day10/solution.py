@@ -21,8 +21,6 @@ def get_metric(store, run_id, metric):
 
 
 
-SupportIQ lab solution — A Minimal Experiment Run Store
-
 from copy import deepcopy
 
 
